@@ -24,3 +24,6 @@ NFC business card that I can link my GitHub or website (when I get one) to.
 | LED | 1 x 50 | $0.63 | [https://www.lcsc.com/product-detail/C2296.html](https://www.lcsc.com/product-detail/C2296.html) |
 | 200nF Capacitor | 1 x 100 | $0.53 | [https://www.lcsc.com/product-detail/C34696.html](https://www.lcsc.com/product-detail/C34696.html) |
 | NT3H2111W0FHKH | 1 | $0.55 | [https://www.lcsc.com/product-detail/C710403.html](https://www.lcsc.com/product-detail/C710403.html) |
+
+
+No AI used in README.md
