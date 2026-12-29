@@ -8,13 +8,13 @@ NFC business card that I can link my GitHub or website (when I get one) to.
 
 ## PCB
 
-<img width="725" height="427" alt="Screenshot 2026-12-28 at 4 24 35 pm" src="https://github.com/user-attachments/assets/bdba8101-5c55-4f6f-bac8-763efc30d667" />
+<img width="903" height="529" alt="Screenshot 2026-12-29 at 7 36 26 pm" src="https://github.com/user-attachments/assets/9c5a57d7-1eac-4e62-bbc7-6eec320c3b53" />
 
 
 ## 3D View
 
-<img width="856" height="485" alt="Screenshot 2026-12-28 at 4 25 06 pm" src="https://github.com/user-attachments/assets/2bbde834-3b94-4ee4-8e65-b4fe2e6ca3b2" />
-<img width="886" height="505" alt="Screenshot 2026-12-28 at 4 25 17 pm" src="https://github.com/user-attachments/assets/e75fbd07-7dd9-4065-bf0e-d9a3ddc2886f" />
+<img width="783" height="460" alt="Screenshot 2026-12-29 at 7 36 54 pm" src="https://github.com/user-attachments/assets/7d55ccc3-b5df-4a67-b3ac-a1f0a2dc59e4" />
+<img width="790" height="474" alt="Screenshot 2026-12-29 at 7 37 15 pm" src="https://github.com/user-attachments/assets/7b14f3b3-5263-4093-91ba-dad750f3ef04" />
 
 
 ## BOM
